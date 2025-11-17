@@ -1,0 +1,225 @@
+/* Page background gradient */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(90deg, #6a1b9a, #3949ab);
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Container */
+.search-container {
+  background: linear-gradient(90deg, #673ab7, #3f51b5);
+  padding: 20px 30px;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  width: 500px;
+  max-width: 100%;
+}
+
+/* Search bar */
+.search-box {
+  position: relative;
+  width: 100%;
+}
+
+.search-box input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 10px 15px 10px 35px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: white;
+  font-size: 16px;
+  outline: none;
+}
+
+.search-box input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* Categories bar */
+.categories {
+  margin-top: 15px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+/*category buttums*/
+.categories button {
+  background: transparent;
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 20px;
+  padding: 6px 16px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+/*when movingover (mighty not be needed)*/
+.categories button:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+/*when clicked*/
+.categories button.active {
+  background-color: white;
+  color: #4a148c;
+  font-weight: 600;
+}
+
+
+/* Song list */
+.songs-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: left; /**/
+  max-width: 1000px;
+}
+
+/* Song Card */
+.song-card {
+  position: relative; /* For positioning the add button */
+  background: darkcyan; /* Card background color */
+  border-radius: 16px;
+  display: flex; /*items position to the left*/
+  align-items: left;
+  padding: 12px;
+  width: 300px;
+  color: white; /* Text color */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s ease;
+}
+
+.song-cover {
+  width: 70px;
+  height: 70px;
+  border-radius: 10px;
+  object-fit: cover;
+  margin-right: 12px;
+}
+
+.song-info {
+  flex: 1;
+  overflow: hidden;
+}
+
+.song-title {
+  font-weight: 600;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+
+.song-artist {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.song-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.song-genre {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 2px 8px;
+  border-radius: 10px;
+  font-size: 12px;
+}
+
+.song-duration {
+  font-size: 13px;
+  opacity: 0.8;
+}
+
+/* Add button */
+.add-button {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: white;
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+
+.add-button:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/*song playing*/
+/* Bottom player container */
+  .player-box {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #222;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    padding: 5px 0px;
+    box-shadow: 0 -2px 10px rgba(0,0,0,0.5);
+    flex-wrap: wrap;
+  }
+
+  .player-box img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    margin-right: 15px;
+    border-radius: 5px;
+  }
+
+
+  .song-info h4, .song-info p {
+    margin: 2px 0;
+  }
+
+  .progress {
+    width: 150px;
+    text-align: right;
+  }
+
+  .progress-bar {
+    height: 5px;
+    background-color: #555;
+    border-radius: 2px;
+    overflow: hidden;
+    margin-top: 5px;
+  }
+
+  .progress-bar-fill {
+    height: 100%;
+    width: 0%;
+    background-color: #1db954;
+    transition: width 0.2s;
+  }
+
+  .time {
+    margin-left: 15px;
+    margin-right: 15px;
+    white-space: nowrap;
+    font-size: 14px;
+  }

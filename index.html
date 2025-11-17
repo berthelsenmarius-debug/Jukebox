@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="styles/style.css" />
+</head>
+<body>
+  <div class="search-container">
+    <div class="search-box">
+      <input type="text" placeholder="Søg efter kunstner eller sangtitel..." />
+    </div>
+    <div class="categories">
+      <button class="active">Alle</button>
+      <button id="1" data-category="Rock">Rock</button>
+      <button id="2" data-category="Jazz">Jazz</button>
+      <button id="3" data-category="Metal">Metal</button>
+      <button id="4" data-category="Alternative & Punk">Alternative & Punk</button>
+      <button id="5" data-category="Rock And Roll	">Rock And Roll</button>
+      <button id="6" data-category="Blues">Blues</button>
+      <button id="7" data-category="Latin">Latin</button>
+      <button id="8"data-category="Reggae">Reggae</button>
+      <button id="9"data-category="Pop">Pop</button>
+      <button id="10"data-category="Soundtrack">Soundtrack</button>
+      <button id="11"data-category="Bossa Nova">Bossa Nova</button>
+      <button id="12"data-category="Easy Listening">Easy Listening</button>
+      <button id="13"data-category="Heavy Metal">Heavy Metal</button>
+      <button id="14"data-category="R&B/Soul">R&B/Soul</button>
+      <button id="15"data-category="Electronica/Dance">Electronica/Dance</button>
+      <button id="16"data-category="World">World</button>
+      <button id="17"data-category="Hip Hop/Rap	">Hip Hop/Rap</button>
+      <button id="23"data-category="Alternative">Alternative</button>
+      <button id="24"data-category="Classical">Classical</button>
+      <button id="25"data-category="Opera">Opera</button>
+    </div>
+  </div>
+  <div class="songs-container" id="songsContainer">
+    <div class="song-card">
+      <img src="data/image-not-found.png" alt="someTittle" class="song-cover" />
+      <div class="song-info">
+      <div class="song-title">someTittle</div>
+      <div class="song-artist">someArtist</div>
+      <div class="song-meta">
+        <span class="song-genre">Pop</span>
+        <span class="song-duration">3:45</span>
+      </div>
+      <button class="add-button">+</button>
+      </div>
+    </div>
+    <div class="song-card">
+      <img src="data/image-not-found.png" alt="someTittle" class="song-cover" />
+      <div class="song-info">
+      <div class="song-title">someTittle</div>
+      <div class="song-artist">someArtist</div>
+      <div class="song-meta">
+        <span class="song-genre">Pop</span>
+        <span class="song-duration">3:45</span>
+      </div>
+      <button class="add-button">+</button>
+      </div>
+    </div>
+    <div class="song-card">
+      <img src="data/image-not-found.png" alt="someTittle" class="song-cover" />
+      <div class="song-info">
+      <div class="song-title">someTittle</div>
+      <div class="song-artist">someArtist</div>
+      <div class="song-meta">
+        <span class="song-genre">Pop</span>
+        <span class="song-duration">3:45</span>
+      </div>
+      <button class="add-button">+</button>
+      </div>
+    </div>
+  </div>
+  
+    
+  <div class="player-box">
+  <img src="data/image-not-found.png" alt="Album Art" id="albumArt">
+  <div class="song-info">
+    <h4 id="songTitle">Song Title</h4>
+    <p id="songArtist">Artist - Genre</p>
+    <div class="progress-bar">
+      <div class="progress-bar-fill" id="progressFill"></div>
+    </div>
+  </div>
+  <div class="time" id="currentTime">0:00 / 0:00</div>
+</div>
+  <div class="basket"></div>
+  <div tag = nextsSongsToBePlayedDisplay></div>
+  <div tag = nextsSongsToBePlayedDisplay></div>
+  <script src="scripts/server.js"></script>
+</body>
+</html>
